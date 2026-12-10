@@ -5,3 +5,4 @@
 nemo-automodel==0.7.0
 torch==2.10.0
 transformers==5.18.0
+torchao==0.16.0
