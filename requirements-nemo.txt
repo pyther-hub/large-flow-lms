@@ -1,0 +1,7 @@
+# Environment for the NeMo AutoModel port (lafa_nemo).
+# Python 3.12. Install: uv pip install -r requirements-nemo.txt
+# torch pinned to 2.10.0 = Lafa's tested version (constraints-tested.txt) and within NeMo's build cap.
+# transformers 5.18.0 is forced by nemo-automodel 0.7.0 (Lafa was tested on 5.3.0; checked for parity in M0).
+nemo-automodel==0.7.0
+torch==2.10.0
+transformers==5.18.0
