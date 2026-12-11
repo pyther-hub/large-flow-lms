@@ -1,0 +1,37 @@
+{
+  "ref_baseline_commit": "40885e933dd2798e4589e57a8cf1883839c76f0f",
+  "torch": "2.10.0",
+  "transformers": "5.3.0",
+  "seed": 42,
+  "cases": {
+    "warmup_nosc_estimate": 0,
+    "warmup_sc": 1,
+    "coupled_sc": 502,
+    "coupled_sc_estimate": 800
+  },
+  "settings": {
+    "bd_size": 4,
+    "noise_scale_mult": 4.0,
+    "time_warp_num_bins": 200,
+    "time_warp_per_position": true,
+    "time_warp_start_step": 500,
+    "warp_uniform_est": true,
+    "warp_est_every": 100,
+    "warp_est_samples": 4,
+    "adaln_init_scale": 0.0,
+    "adaln_no_shift": true,
+    "adaln_gate_init": 1.0,
+    "enable_self_cond": true,
+    "sc_mode": "residual",
+    "sc_drop_rate": 0.5,
+    "freeze_embed": false,
+    "freeze_lm_head": false,
+    "embed_norm_project": true,
+    "ar_loss": true,
+    "ar_loss_weight": 1.0,
+    "flow_ce_weight": 1.0,
+    "denoise_mse_weight": 1.0,
+    "ema_decay": 0.999,
+    "adaln_share_layers": false
+  }
+}

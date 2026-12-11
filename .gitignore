@@ -27,3 +27,8 @@ wandb/
 *.log
 .env
 .env.*
+.claude/skills/
+.DS_Store
+
+# Reference fixtures are checked in despite the *.pt rule above.
+!tests/parity/fixtures/*.pt
